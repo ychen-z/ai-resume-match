@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Resume</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="header">AI Resume</div>
+      <div class="scores">
+        <div class="score"><span>总体</span><b id="score-overall">-</b></div>
+        <div class="score"><span>技能</span><b id="score-skill">-</b></div>
+        <div class="score"><span>经验</span><b id="score-exp">-</b></div>
+        <div class="score"><span>教育</span><b id="score-edu">-</b></div>
+      </div>
+      <canvas id="radar" width="280" height="280"></canvas>
+      <div class="actions">
+        <button id="export">导出PDF</button>
+        <button id="openOptions">规则设置</button>
+        <button id="openHistory">历史记录</button>
+      </div>
+      <div id="report"></div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

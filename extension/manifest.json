@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AI Resume Matcher",
+  "version": "0.1.0",
+  "description": "解析简历并进行智能匹配评估，提供评分仪表盘与报告导出。",
+  "permissions": ["storage", "scripting", "activeTab", "downloads"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "AI Resume",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "css": ["contentStyle.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

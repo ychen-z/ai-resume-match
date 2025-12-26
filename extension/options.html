@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Resume 规则设置</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>规则设置</h1>
+      <label><input type="checkbox" id="prefer985211" />985/211偏好</label>
+      <h2>技能权重</h2>
+      <div id="skillWeights"></div>
+      <h2>技能加成</h2>
+      <div id="skillBoost"></div>
+      <h2>阈值</h2>
+      <div class="row">
+        <label>技能</label
+        ><input id="thr-skill" type="number" step="0.1" min="0" max="1" />
+      </div>
+      <div class="row">
+        <label>经验</label
+        ><input id="thr-exp" type="number" step="0.1" min="0" max="1" />
+      </div>
+      <div class="row">
+        <label>教育</label
+        ><input id="thr-edu" type="number" step="0.1" min="0" max="1" />
+      </div>
+      <h2>DeepSeek Key</h2>
+      <input id="deepseek" type="password" placeholder="sk-..." />
+      <div class="actions">
+        <button id="save">保存</button>
+      </div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>

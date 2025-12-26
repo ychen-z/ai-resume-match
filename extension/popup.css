@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+}
+#app {
+  width: 320px;
+  padding: 12px;
+}
+.header {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.scores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.score {
+  background: #f5f7fa;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+}
+button {
+  border: 0;
+  background: #1677ff;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover {
+  background: #125bd1;
+}
+#report {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #444;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,9 @@
+.ai-resume-overlay { position: fixed; top: 12px; left: 12px; z-index: 2147483647; background: #ffffff; color: #222; border: 1px solid #e5e7eb; box-shadow: 0 6px 20px rgba(0,0,0,0.12); border-radius: 10px; width: 280px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial; overflow: hidden; }
+.ai-resume-overlay .header { background: #f5f7fa; padding: 8px 10px; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: space-between; cursor: move; }
+.ai-resume-overlay .content { padding: 10px; }
+.ai-resume-overlay .overall { font-size: 28px; font-weight: 700; color: #1677ff; }
+.ai-resume-overlay .grid { margin-top: 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ai-resume-overlay .cell { background: #f8fafc; border-radius: 8px; padding: 6px; display: flex; align-items: center; justify-content: space-between; font-size: 12px; }
+.ai-resume-overlay .footer { display: flex; gap: 8px; margin-top: 8px; }
+.ai-resume-overlay button { border: 0; background: #1677ff; color: #fff; padding: 6px 8px; border-radius: 6px; font-size: 12px; cursor: pointer; }
+.ai-resume-overlay button.secondary { background: #e5e7eb; color: #222; }

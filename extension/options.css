@@ -1,0 +1,42 @@
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+}
+h1 {
+  font-size: 20px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+input[type="number"],
+input[type="password"] {
+  width: 200px;
+  padding: 6px;
+}
+#skillWeights,
+#skillBoost {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.actions {
+  margin-top: 12px;
+}
+button {
+  border: 0;
+  background: #1677ff;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
